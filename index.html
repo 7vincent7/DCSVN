@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đảng Cộng sản Việt Nam</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #9face6);
+            min-height: 100vh;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        .author {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        /* ===== MỤC LỚN ===== */
+        .main-btn {
+            width: 100%;
+            padding: 14px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 8px;
+            background: #6c63ff;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            text-align: left;
+        }
+
+        .main-content {
+            display: none;
+            padding: 15px;
+            border-left: 4px solid #6c63ff;
+            margin-bottom: 10px;
+        }
+
+        /* ===== MỤC NHỎ ===== */
+        .sub-btn {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border: none;
+            border-radius: 6px;
+            background: #f0f0f0;
+            cursor: pointer;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        .sub-content {
+            display: none;
+            padding: 10px 15px;
+            margin-left: 15px;
+            border-left: 3px solid #ccc;
+        }
+
+        /* ===== MỤC RẤT NHỎ (CHI TIẾT) ===== */
+        .detail {
+            margin-top: 8px;
+            padding: 10px;
+            background: #fafafa;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>📚 Đảng Cộng sản Việt Nam - Người tổ chức, lãnh đạo mọi thắng lợi của Cách mạng Việt Nam</h2>
+    <div class="author">Tác giả: <strong>2/ Nguyễn Đình Linh</strong></div>
+
+    <!-- ===== MỤC 1 ===== -->
+<button class="main-btn" onclick="toggle('main1')">▶ Mục 1. Sự ra đời của Đảng Cộng sản Việt Nam</button>
+<div id="main1" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub1-1')">➤ Mục 1.1. Bối cảnh lịch sử</button>
+    <div id="sub1-1" class="sub-content">
+        <div class="detail">
+            Trong giai đoạn cách mạng Việt Nam rơi vào khủng hoảng về đường lối cứu nước, Nguyễn Tất Thành đã ra đi tìm con đường giải phóng dân tộc. Bước ngoặt tư tưởng của Người diễn ra khi tiếp cận Luận cương của Lênin về vấn đề dân tộc và thuộc địa, từ đó nhận ra con đường cách mạng vô sản gắn giải phóng dân tộc với giải phóng giai cấp và chủ nghĩa xã hội.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-2')">➤ Mục 1.2. Tiếp thu chủ nghĩa Mác-Lênin</button>
+    <div id="sub1-2" class="sub-content">
+        <div class="detail">
+            Nguyễn Ái Quốc trở thành người Việt Nam đầu tiên tiếp thu sáng tạo chủ nghĩa Mác-Lênin và xác định đây là con đường đúng đắn để giải phóng dân tộc. Sau khi trở thành chiến sĩ cộng sản, Người tham gia phong trào cộng sản quốc tế, tích cực truyền bá chủ nghĩa Mác-Lênin vào Việt Nam và chuẩn bị các điều kiện cho việc thành lập một chính đảng cách mạng.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-3')">➤ Mục 1.3. Chuẩn bị thành lập Đảng</button>
+    <div id="sub1-3" class="sub-content">
+        <div class="detail">
+            Tháng 12-1924, Nguyễn Ái Quốc đến Quảng Châu (Trung Quốc) để trực tiếp chỉ đạo công tác chuẩn bị. Chủ nghĩa Mác-Lênin cùng các tài liệu tuyên truyền đã được giai cấp công nhân và nhân dân đón nhận, thúc đẩy phong trào đấu tranh phát triển mạnh và đặt ra yêu cầu cần có một tổ chức Đảng chính trị lãnh đạo.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-4')">➤ Mục 1.4. Sự xuất hiện của các tổ chức cộng sản</button>
+    <div id="sub1-4" class="sub-content">
+        <div class="detail">
+            Năm 1929, ba tổ chức cộng sản lần lượt ra đời: Đông Dương Cộng sản Đảng ở Bắc Kỳ, An Nam Cộng sản Đảng ở Nam Kỳ và Đông Dương Cộng sản Liên đoàn ở Trung Kỳ. Tuy phản ánh xu thế phát triển tất yếu của cách mạng, nhưng việc tồn tại riêng rẽ có nguy cơ gây chia rẽ, đòi hỏi phải thống nhất thành một đảng duy nhất.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-5')">➤ Mục 1.5. Hội nghị hợp nhất và thành lập Đảng</button>
+    <div id="sub1-5" class="sub-content">
+        <div class="detail">
+            Ngày 3-2-1930, dưới sự chủ trì của Nguyễn Ái Quốc, hội nghị hợp nhất các tổ chức cộng sản được tổ chức tại Cửu Long (Hương Cảng, Trung Quốc). Hội nghị quyết định thành lập Đảng Cộng sản Việt Nam và thông qua các văn kiện quan trọng như Chánh cương, Sách lược, Chương trình và Điều lệ tóm tắt.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-6')">➤ Mục 1.6. Ý nghĩa lịch sử</button>
+    <div id="sub1-6" class="sub-content">
+        <div class="detail">
+            Sự ra đời của Đảng là kết quả của sự kết hợp giữa chủ nghĩa Mác-Lênin với phong trào công nhân và phong trào yêu nước, đồng thời là thành quả của quá trình chuẩn bị về chính trị, tư tưởng và tổ chức. Đây là mốc lớn trong lịch sử cách mạng Việt Nam, chấm dứt cuộc khủng hoảng về đường lối cứu nước và khẳng định giai cấp công nhân đã đủ năng lực lãnh đạo cách mạng.
+        </div>
+    </div>
+
+</div>
+
+
+    <!-- ===== MỤC 2 ===== -->
+<button class="main-btn" onclick="toggle('main2')">▶ Mục 2. Đảng lãnh đạo giành chính quyền cách mạng về tay Nhân dân (1930 - 1945)</button>
+<div id="main2" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub2-1')">➤ Mục 2.1. Thành lập Đảng Cộng sản Việt Nam (1930)</button>
+    <div id="sub2-1" class="sub-content">
+        <div class="detail">
+            Ngày 3/2/1930, tại Hương Cảng (Trung Quốc), Nguyễn Ái Quốc đã chủ trì hội nghị hợp nhất ba tổ chức cộng sản gồm Đông Dương Cộng sản Đảng, An Nam Cộng sản Đảng và Đông Dương Cộng sản liên đoàn để thành lập Đảng Cộng sản Việt Nam.  
+            Sự ra đời của Đảng là bước ngoặt quan trọng trong lịch sử cách mạng Việt Nam, chấm dứt tình trạng khủng hoảng về đường lối và tổ chức lãnh đạo của phong trào yêu nước đầu thế kỷ XX.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-2')">➤ Mục 2.2. Đảng ra đời – tất yếu lịch sử</button>
+    <div id="sub2-2" class="sub-content">
+        <div class="detail">
+            Việc thành lập Đảng được xem là tất yếu lịch sử, quyết định phương hướng phát triển của dân tộc.  
+            Từ đây, phong trào cách mạng Việt Nam có một lực lượng lãnh đạo thống nhất, đủ khả năng tập hợp quần chúng đấu tranh chống áp bức và giành độc lập.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-3')">➤ Mục 2.3. Lãnh đạo phong trào đấu tranh cách mạng</button>
+    <div id="sub2-3" class="sub-content">
+        <div class="detail">
+            Dưới sự lãnh đạo của Đảng, nhân dân Việt Nam đã đứng lên đấu tranh chống thực dân, từng bước xây dựng lực lượng cách mạng.  
+            Các phong trào yêu nước được tổ chức bài bản hơn, tạo nền tảng cho cuộc đấu tranh giải phóng dân tộc.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-4')">➤ Mục 2.4. Chuẩn bị lực lượng cho cách mạng</button>
+    <div id="sub2-4" class="sub-content">
+        <div class="detail">
+            Đảng tập trung xây dựng khối đoàn kết toàn dân, phát triển tổ chức cách mạng và củng cố niềm tin của nhân dân.  
+            Đây là giai đoạn quan trọng nhằm chuẩn bị cả về chính trị, tư tưởng và tổ chức cho cuộc tổng khởi nghĩa sau này.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-5')">➤ Mục 2.5. Chớp thời cơ lịch sử</button>
+    <div id="sub2-5" class="sub-content">
+        <div class="detail">
+            Khi tình hình thế giới và trong nước xuất hiện thời cơ thuận lợi, Đảng đã kịp thời lãnh đạo nhân dân tiến hành tổng khởi nghĩa, làm thay đổi cục diện chính trị và xã hội.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-6')">➤ Mục 2.6. Giành chính quyền về tay Nhân dân</button>
+    <div id="sub2-6" class="sub-content">
+        <div class="detail">
+            Cách mạng đã đưa chính quyền về tay nhân dân, mở ra một kỷ nguyên mới cho dân tộc – kỷ nguyên độc lập và tự do, nơi nhân dân trở thành chủ thể của đất nước.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-7')">➤ Mục 2.7. Ý nghĩa lịch sử của thắng lợi</button>
+    <div id="sub2-7" class="sub-content">
+        <div class="detail">
+            Thắng lợi của cách mạng khẳng định vai trò lãnh đạo đúng đắn của Đảng, đồng thời chứng minh sức mạnh của khối đại đoàn kết dân tộc trong cuộc đấu tranh giành quyền tự quyết.
+        </div>
+    </div>
+
+</div>
+
+
+    <!-- ===== MỤC 3 ===== -->
+<button class="main-btn" onclick="toggle('main3')">▶ Mục 3. Đảng lãnh đạo Nhân dân kháng chiến chống thực dân Pháp thắng lợi (1945 - 1954)</button>
+<div id="main3" class="main-content">
+    <button class="sub-btn" onclick="toggle('m3-1')">▶ 3.1. Bảo vệ chính quyền cách mạng sau Cách mạng Tháng Tám</button>
+    <div id="m3-1" class="sub-content">
+        <div class="detail">
+            Sau Cách mạng Tháng Tám năm 1945, nước Việt Nam Dân chủ Cộng hòa ra đời trong bối cảnh vô cùng khó khăn: thù trong, giặc ngoài; nền kinh tế kiệt quệ; nạn đói, nạn dốt hoành hành. Đảng đã lãnh đạo Nhân dân vừa xây dựng chính quyền cách mạng, vừa đấu tranh chống lại các thế lực phản cách mạng, từng bước củng cố nền độc lập non trẻ. Các phong trào tăng gia sản xuất, xóa nạn mù chữ và xây dựng đời sống mới được phát động rộng khắp.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('m3-2')">▶ 3.2. Toàn quốc kháng chiến chống thực dân Pháp</button>
+    <div id="m3-2" class="sub-content">
+        <div class="detail">
+            Trước âm mưu tái chiếm Việt Nam của thực dân Pháp, Đảng và Chủ tịch Hồ Chí Minh đã kiên trì chủ trương hòa hoãn để tranh thủ thời gian chuẩn bị lực lượng. Khi không thể tránh khỏi chiến tranh, ngày 19/12/1946, Lời kêu gọi Toàn quốc kháng chiến được ban bố, khẳng định quyết tâm “thà hy sinh tất cả chứ nhất định không chịu mất nước, không chịu làm nô lệ”. Đường lối kháng chiến toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính đã huy động được sức mạnh của cả dân tộc.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('m3-3')">▶ 3.3. Xây dựng và phát triển lực lượng kháng chiến</button>
+    <div id="m3-3" class="sub-content">
+        <div class="detail">
+            Trong những năm đầu kháng chiến, quân và dân ta thực hiện chiến lược “vừa kháng chiến, vừa kiến quốc”, xây dựng căn cứ địa cách mạng, phát triển lực lượng vũ trang ba thứ quân và củng cố khối đại đoàn kết toàn dân. Nhiều chiến dịch quan trọng đã làm thay đổi cục diện chiến trường, tiêu biểu là Chiến dịch Việt Bắc Thu – Đông năm 1947 và Chiến dịch Biên giới năm 1950, tạo bước chuyển từ phòng ngự sang thế tiến công.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('m3-4')">▶ 3.4. Tổng tiến công và chiến thắng Điện Biên Phủ</button>
+    <div id="m3-4" class="sub-content">
+        <div class="detail">
+            Đỉnh cao của cuộc kháng chiến chống thực dân Pháp là Chiến dịch Điện Biên Phủ năm 1954. Dưới sự lãnh đạo sáng suốt của Đảng, quân và dân ta đã vượt qua muôn vàn gian khổ, làm nên chiến thắng “lừng lẫy năm châu, chấn động địa cầu”. Chiến thắng này buộc Pháp phải ký Hiệp định Giơ-ne-vơ, chấm dứt chiến tranh, lập lại hòa bình ở Đông Dương, mở ra giai đoạn mới cho cách mạng Việt Nam.
+        </div>
+    </div>
+</div>
+
+    <!-- ===== MỤC 4 ===== -->
+<button class="main-btn" onclick="toggle('main4')">▶ Mục 4. Đảng lãnh đạo Nhân dân Kháng chiến chống Mỹ, cứu nước và xây dựng chủ nghĩa xã hội ở miền Bắc (1954 - 1975)</button>
+<div id="main4" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub4-1')">➤ Mục 4.1. Bối cảnh lịch sử sau năm 1954</button>
+    <div id="sub4-1" class="sub-content">
+        <div class="detail">
+            Sau Hiệp định Genève năm 1954, đất nước tạm thời bị chia cắt. Đảng đã lãnh đạo Nhân dân vừa tiến hành xây dựng chủ nghĩa xã hội ở miền Bắc, vừa đấu tranh giải phóng miền Nam, hướng tới mục tiêu thống nhất đất nước.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub4-2')">➤ Mục 4.2. Xây dựng chủ nghĩa xã hội ở miền Bắc</button>
+    <div id="sub4-2" class="sub-content">
+        <div class="detail">
+            Miền Bắc được củng cố về chính trị, kinh tế và quốc phòng, trở thành hậu phương vững chắc cho tiền tuyến miền Nam. Việc tăng cường tiềm lực vật chất và tinh thần đã tạo nền tảng quan trọng cho cuộc đấu tranh lâu dài chống lại các thế lực xâm lược.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub4-3')">➤ Mục 4.3. Kháng chiến chống Mỹ, cứu nước</button>
+    <div id="sub4-3" class="sub-content">
+        <div class="detail">
+            Dưới sự lãnh đạo của Đảng, Nhân dân Việt Nam đã kiên cường chiến đấu suốt 21 năm chống lại đế quốc Mỹ và chính quyền tay sai. Đỉnh cao là cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975, kết thúc thắng lợi cuộc kháng chiến và tạo điều kiện để đất nước được thống nhất.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub4-4')">➤ Mục 4.4. Ý nghĩa lịch sử</button>
+    <div id="sub4-4" class="sub-content">
+        <div class="detail">
+            Thắng lợi năm 1975 chấm dứt nhiều thập kỷ chiến tranh, khôi phục độc lập, chủ quyền và toàn vẹn lãnh thổ. Đồng thời mở ra một kỷ nguyên mới cho dân tộc – kỷ nguyên hòa bình, thống nhất và cùng tiến lên chủ nghĩa xã hội, đồng thời nâng cao vị thế của Việt Nam trên trường quốc tế.
+        </div>
+    </div>
+
+</div>
+
+</div>
+
+<script>
+    function toggle(id) {
+        const el = document.getElementById(id);
+        el.style.display = (el.style.display === "block") ? "none" : "block";
+    }
+</script>
+
+</body>
+</html>
